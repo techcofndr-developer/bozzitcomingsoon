@@ -45,7 +45,7 @@ export default function Home() {
 
 
   return (
-    <main className="relative w-full h-screen overflow-hidden bg-[#FFD400] text-[#1F1F1F]">
+    <main className="relative w-full h-screen overflow-hidden bg-[#F5F0E6] text-[#1A1A18]">
       {/* Animated Tactile Paper Grain Overlay */}
       <div className="grain-overlay" />
 
@@ -84,7 +84,7 @@ export default function Home() {
             className="flex flex-col items-end text-right font-mono text-[9.5px] tracking-[0.18em] uppercase opacity-55"
           >
             <span className="flex items-center gap-2 font-semibold">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#1F1F1F] opacity-75 animate-pulse" />
+              <span className="w-1.5 h-1.5 rounded-full bg-[#C1502E] opacity-90 animate-pulse" />
               Currently Building
             </span>
             <span className="mt-1.5 font-bold tabular-nums">{timeString || "00:00:00 AM"}</span>
@@ -100,7 +100,7 @@ export default function Home() {
               transition={{ type: "spring", stiffness: 250, damping: 15 }}
               className="cursor-default"
             >
-              <h1 className="font-['General_Sans',sans-serif] font-black text-[12vw] md:text-[7vw] leading-[0.9] tracking-tighter uppercase select-text">
+              <h1 className="font-black text-[12vw] md:text-[7vw] leading-[0.9] tracking-tighter uppercase select-text">
                 <span className="block overflow-hidden py-1 pr-12">
                   <motion.span
                     className="block"
@@ -131,7 +131,7 @@ export default function Home() {
               initial={{ y: 20, opacity: 0 }}
               animate={isLoaded ? { y: 0, opacity: 0.7 } : {}}
               transition={{ delay: 1.4, ...textFadeTransition }}
-              className="font-['Satoshi',sans-serif] text-xs md:text-sm tracking-wider leading-relaxed max-w-md font-medium select-text opacity-70"
+              className="text-xs md:text-sm tracking-wider leading-relaxed max-w-md font-medium select-text opacity-70"
             >
               Bozzit is under construction — our ideas aren&apos;t.
             </motion.p>
@@ -147,7 +147,7 @@ export default function Home() {
           >
             <a
               href="mailto:wearebozzit@gmail.com"
-              className="group flex flex-col items-start gap-1.5 font-['Satoshi',sans-serif]"
+              className="group flex flex-col items-start gap-1.5"
             >
               <span className="text-[10px] font-black tracking-[0.25em] uppercase flex items-center gap-1.5 opacity-60 group-hover:opacity-100 transition-opacity duration-300">
                 Say hi
@@ -157,7 +157,7 @@ export default function Home() {
               </span>
               <span className="relative text-sm font-bold tracking-wider opacity-85 py-0.5 select-text">
                 wearebozzit@gmail.com
-                <span className="absolute bottom-0 left-0 w-full h-[1.2px] bg-[#1F1F1F] scale-x-0 origin-left transition-transform duration-300 ease-out group-hover:scale-x-100" />
+                <span className="absolute bottom-0 left-0 w-full h-[1.2px] bg-[#C1502E] scale-x-0 origin-left transition-transform duration-300 ease-out group-hover:scale-x-100" />
               </span>
             </a>
           </motion.div>
@@ -169,7 +169,7 @@ export default function Home() {
             initial={{ opacity: 0, y: 15 }}
             animate={isLoaded ? { opacity: 0.4, y: 0 } : {}}
             transition={{ delay: 1.8, ...textFadeTransition }}
-            className="font-['Satoshi',sans-serif] text-[9.5px] font-bold tracking-[0.12em] uppercase text-right"
+            className="text-[9.5px] font-bold tracking-[0.12em] uppercase text-right"
           >
             Building something worth waiting for.
           </motion.div>

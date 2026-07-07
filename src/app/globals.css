@@ -1,13 +1,14 @@
-@import url('https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,700,900&f[]=general-sans@300,400,500,600,700&display=swap');
-
 @import "tailwindcss";
 
-
 :root {
-  --background: #FFD400;
-  --foreground: #1F1F1F;
-  --color-brand: #FFD400;
-  --color-charcoal: #1F1F1F;
+  --background: #F5F0E6;      /* Bone paper */
+  --foreground: #1A1A18;      /* Bozzit ink */
+  --color-brand: #F5F0E6;     /* Bone paper */
+  --color-charcoal: #1A1A18;  /* Bozzit ink */
+  --color-ink: #1A1A18;       /* Bozzit ink */
+  --color-indigo: #23324D;    /* Deep indigo */
+  --color-ember: #C1502E;     /* Terracotta ember */
+  --color-ochre: #C99A3D;     /* Brass ochre */
 }
 
 * {
@@ -19,7 +20,7 @@
 html, body {
   background-color: var(--color-brand);
   color: var(--color-charcoal);
-  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
   overflow: hidden;
   height: 100vh;
   width: 100vw;
@@ -33,6 +34,7 @@ html, body {
   background-color: var(--color-charcoal);
   color: var(--color-brand);
 }
+
 
 /* Animated paper grain overlay */
 .grain-overlay {
