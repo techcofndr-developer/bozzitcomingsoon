@@ -65,7 +65,7 @@ export default function Home() {
           >
             <Image 
               src="/logo.png" 
-              alt="Bozzit Studio" 
+              alt="Bozzit" 
               width={240}
               height={180}
               priority
